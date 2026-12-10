@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Farhad+Hossain+%F0%9F%91%8B;Full+Stack+Developer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Digital+Solutions" />
 
-<h3>Full Stack Developer | Software Engineer</h3>
+<h3> .NET Developer|Full Stack Developer | Software Engineer</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Open_to-Remote_Opportunities-2ea44f?style=for-the-badge"/>
