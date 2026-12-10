@@ -21,7 +21,8 @@ I'm Farhad Hossain, a Full Stack Developer passionate about building modern, sca
 
 I enjoy solving real-world problems through software engineering, designing REST APIs, building responsive interfaces, and developing database-driven applications.
 
-- 💻 Full Stack Web Application Development
+- 💻 ASP Dot NET Development
+-💻 Full Stack Web Application Development
 - ⚙️ Backend Development & REST API Design
 - 🗄️ Database Design & Management
 - 🎨 Modern Responsive UI Development
